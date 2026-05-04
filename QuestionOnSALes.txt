@@ -1,0 +1,34 @@
+Basic Tasks
+1) Load the dataset using Pandas
+2) Display the first 5 rows
+3) Check the shape of the dataset
+4) Display column names
+5) Check for missing values
+
+🔹 Data Analysis
+6) What is the total revenue?
+7) What is the average units sold?
+8) Find the maximum and minimum revenue
+9) Count how many records exist per region
+10) Count how many times each product appears
+
+🔹 Filtering
+11) Show all sales where Units_Sold > 5
+12) Show sales in the North region only
+13) Filter data where Product = Laptop
+14)Show rows where Revenue > 3000
+
+🔹 Grouping (Very Important)
+15) Total revenue per Region
+16) Total units sold per Product
+17) Average revenue per Product
+18) Which region has the highest total revenue?
+
+🔹 New Columns
+19) Create a new column:
+Profit = Revenue - (Units_Sold × 200) (assume cost price = 200)
+20) Display dataset with the new column
+
+🔹 Sorting
+21) Sort data by Revenue (descending)
+22) Sort by Units_Sold (ascending)
